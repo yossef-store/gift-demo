@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>💕 لـ نور 💕</title><meta name="theme-color" content="#FF69B4"><meta name="color-scheme" content="only light"><style>@font-face { font-family: 'MmCairo'; src: url('./2-cairo.ttf') format('truetype'); font-weight: 200 900; font-display:swap; }
+@font-face { font-family: 'MmAmiri'; src: url('./4-amiri.ttf') format('truetype'); font-weight: 400; font-display:swap; }
+@font-face { font-family: 'MmAmiri'; src: url('./5-amiri-b.ttf') format('truetype'); font-weight: 700; font-display:swap; }
+@font-face { font-family: 'MmVibes'; src: url('./3-vibes.ttf') format('truetype'); font-display:swap; }
+html { background-color:#FF8DB8; color-scheme: only light; } html, body, #root { margin: 0; min-height: 100%; }
+body { background-color:#FF8DB8; background: linear-gradient(135deg,#FFB6C1 0%,#FF69B4 100%) fixed; }
+.mm-root { background-color:#FF8DB8; --pink:#FF69B4; --soft:#FFB6C1; --dark:#FF1493; --shadow:rgba(255,105,180,.3); font-family:'MmCairo','Cairo',sans-serif; min-height:100vh; position:relative; overflow-x:hidden; background: linear-gradient(135deg,#FFB6C1 0%,#FF69B4 100%); box-sizing:border-box; }
+.mm-root *, .mm-root *::before, .mm-root *::after { box-sizing: border-box; }
+.mm-hearts { position:fixed; top:0;left:0;right:0;bottom:0; pointer-events:none; z-index:1; overflow:hidden; }
+.mm-heart { position:absolute; top:0; background-size:contain; background-repeat:no-repeat; background-position:center; opacity:0; animation: mm-float 15s infinite; filter: drop-shadow(0 2px 4px rgba(255,105,180,.3)); }
+@keyframes mm-float { 0%{transform:translateY(100vh) rotate(0) scale(.8);opacity:0} 10%{opacity:.6} 90%{opacity:.6} 100%{transform:translateY(-100vh) rotate(360deg) scale(1.2);opacity:0} }
+.mm-login { position:relative; z-index:10; display:flex; justify-content:center; align-items:center; min-height:100vh; padding:20px; transition: opacity .5s, transform .5s; }
+.mm-box { background:rgba(255,255,255,.98); padding:50px 40px; border-radius:30px; box-shadow:0 20px 60px var(--shadow),0 0 40px rgba(255,105,180,.2); max-width:450px; width:100%; text-align:center; animation: mm-scale .8s ease-out; border:2px solid rgba(255,182,193,.3); position:relative; overflow:hidden; }
+.mm-box::before { content:''; position:absolute; top:-50%; left:-50%; width:200%; height:200%; background:radial-gradient(circle,rgba(255,105,180,.1) 0%,transparent 70%); animation: mm-rot 20s linear infinite; pointer-events:none; }
+@keyframes mm-rot { to { transform: rotate(360deg); } }
+@keyframes mm-scale { from{opacity:0;transform:scale(.8)} to{opacity:1;transform:scale(1)} }
+.mm-title { position:relative; font-family:'MmVibes',cursive; font-size:3.6rem; color:var(--dark); margin:0 0 15px; font-weight:400; text-shadow:2px 2px 4px var(--shadow); direction:ltr; }
+.mm-sub { position:relative; font-size:1.2rem; color:#4A4A4A; margin:0 0 30px; }
+.mm-group { position:relative; margin-bottom:25px; text-align:right; }
+.mm-group label { display:block; font-size:1.1rem; color:var(--pink); margin-bottom:10px; font-weight:600; }
+.mm-group input { width:100%; padding:15px 20px; border:3px solid var(--soft); border-radius:15px; font-size:1.1rem; font-family:inherit; transition:all .3s; background:#fff; color:#4A4A4A; }
+.mm-group input:focus { outline:none; border-color:var(--pink); box-shadow:0 0 20px var(--shadow); transform:scale(1.02); }
+.mm-btn { position:relative; width:100%; padding:18px; background:linear-gradient(135deg,#FF1493,#FF69B4); color:#fff; border:none; border-radius:15px; font-size:1.3rem; font-weight:700; cursor:pointer; transition:all .3s; font-family:inherit; box-shadow:0 10px 30px var(--shadow),0 0 20px rgba(255,105,180,.3); overflow:hidden; }
+.mm-btn:hover { transform:translateY(-3px) scale(1.02); box-shadow:0 15px 40px var(--shadow),0 0 30px rgba(255,105,180,.5); }
+.mm-btn:active { transform:translateY(0); }
+.mm-btn span { position:relative; z-index:1; }
+.mm-error { position:relative; margin-top:20px; padding:15px; border-radius:12px; font-size:1.1rem; font-weight:600; min-height:50px; display:flex; align-items:center; justify-content:center; }
+.mm-error.show { background:rgba(255,105,180,.15); border:2px solid var(--pink); color:var(--dark); animation: mm-shake .5s; }
+@keyframes mm-shake { 0%,100%{transform:translateX(0)} 25%{transform:translateX(-10px)} 75%{transform:translateX(10px)} }
+.mm-main { position:relative; z-index:10; padding:40px 20px; animation: mm-fade 1s ease-out; }
+@keyframes mm-fade { from{opacity:0} to{opacity:1} }
+.mm-section { max-width:900px; margin:0 auto 80px; }
+.mm-memories { max-width:1200px; } .mm-video { max-width:1000px; } .mm-music { max-width:800px; }
+.mm-st { font-family:'MmVibes',cursive; direction:ltr; font-weight:400; font-size:3.6rem; color:var(--dark); text-align:center; margin:0 0 40px; text-shadow:2px 2px 4px rgba(255,105,180,.3); position:relative; padding-bottom:20px; }
+.mm-st::after { content:''; position:absolute; bottom:0; left:50%; transform:translateX(-50%); width:100px; height:4px; background:linear-gradient(135deg,#FF1493,#FF69B4); border-radius:2px; box-shadow:0 2px 8px rgba(255,105,180,.4); }
+.mm-panel { background:rgba(255,255,255,.98); border-radius:30px; box-shadow:0 20px 60px var(--shadow),0 0 40px rgba(255,105,180,.2); border:2px solid rgba(255,182,193,.3); }
+.mm-poembox { padding:50px 40px; border:3px solid var(--soft); text-align:center; font-family:'MmAmiri',serif; }
+.mm-line { font-size:1.8rem; color:#4A4A4A; margin:20px 0; line-height:1.8; padding:10px 0; animation: mm-up 1s ease-out backwards; transition: transform .3s, color .3s; }
+.mm-line:hover { transform:translateX(-10px); color:var(--dark); text-shadow:0 2px 4px rgba(255,105,180,.3); }
+@keyframes mm-up { from{opacity:0;transform:translateY(30px)} to{opacity:1;transform:none} }
+.mm-gallery { padding:40px; }
+.mm-scroll { display:flex; gap:20px; overflow-x:auto; padding:20px 0; scroll-behavior:smooth; }
+.mm-scroll::-webkit-scrollbar { height:8px; } .mm-scroll::-webkit-scrollbar-track { background:#FFE4E1; border-radius:10px; } .mm-scroll::-webkit-scrollbar-thumb { background:var(--pink); border-radius:10px; }
+.mm-item { flex:0 0 auto; width:350px; height:350px; border-radius:20px; display:flex; align-items:center; justify-content:center; color:#fff; font-family:Arial,sans-serif; font-size:1.6rem; box-shadow:0 10px 30px var(--shadow),0 0 20px rgba(255,105,180,.2); transition: transform .3s, box-shadow .3s; border:3px solid rgba(255,182,193,.3); cursor:pointer; }
+.mm-item:hover { transform:translateY(-10px) scale(1.05); box-shadow:0 20px 50px var(--shadow),0 0 30px rgba(255,105,180,.4); border-color:var(--pink); }
+.mm-vid { padding:20px; }
+.mm-soon{width:100%;min-height:220px;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'MmAmiri',serif;font-size:2.2rem;color:#FF1493;background:#FFE4EC;border-radius:20px;border:3px dashed #FFB6C1;padding:20px;box-sizing:border-box}
+.mm-vidwrap{position:relative;width:100%;padding-top:56.25%;border-radius:15px;overflow:hidden;background:#000}.mm-vidwrap iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+.mm-song{margin-bottom:20px}
+#mmMute{position:fixed;bottom:18px;left:18px;z-index:50;width:48px;height:48px;border-radius:50%;border:2px solid #FF69B4;background:rgba(255,255,255,.92);font-size:22px;line-height:1;cursor:pointer;display:none;box-shadow:0 4px 14px rgba(255,105,180,.4);padding:0}
+.mm-vidph { aspect-ratio:16/9; border-radius:15px; background:#222; color:#fff; display:flex; align-items:center; justify-content:center; font-size:1.3rem; }
+.mm-player { padding:40px; text-align:center; position:relative; }
+.mm-player::before { content:'🎵'; position:absolute; top:15px; right:20px; font-size:2rem; opacity:.3; }
+.mm-bar { display:flex; align-items:center; gap:14px; background:#f1f3f4; border-radius:50px; padding:12px 20px; margin-bottom:20px; direction:ltr; color:#555; }
+.mm-bar i { flex:1; height:4px; border-radius:2px; background:#ccc; }
+.mm-note { font-size:1.3rem; color:var(--pink); font-weight:600; margin:20px 0 0; padding:15px; background:rgba(255,182,193,.1); border-radius:15px; border:2px dashed var(--soft); animation: mm-pulse 3s ease-in-out infinite; }
+@keyframes mm-pulse { 0%,100%{opacity:1} 50%{opacity:.6} }
+.mm-final { margin-bottom:60px; }
+.mm-love { padding:80px 40px; text-align:center; border:3px solid var(--soft); }
+.mm-word { font-family:'MmAmiri',serif; font-size:5rem; color:var(--dark); font-weight:700; margin:0; text-shadow:3px 3px 6px var(--shadow),0 0 20px rgba(255,105,180,.5); animation: mm-glow 3s ease-in-out infinite; }
+.mm-from { margin:16px 0 0; color:var(--pink); font-weight:600; font-size:1.2rem; }
+@keyframes mm-glow { 0%,100%{text-shadow:3px 3px 6px var(--shadow),0 0 20px rgba(255,105,180,.5)} 50%{text-shadow:3px 3px 6px var(--shadow),0 0 30px rgba(255,105,180,.8)} }
+@media (max-width:768px){ .mm-st{font-size:3rem} .mm-line{font-size:1.4rem} .mm-item{width:300px;height:300px} .mm-gallery{padding:30px 20px} .mm-word{font-size:3.5rem} .mm-box{padding:40px 25px} }
+@media (max-width:480px){ .mm-title{font-size:2.8rem} .mm-st{font-size:2.4rem} .mm-line{font-size:1.2rem;margin:15px 0} .mm-item{width:250px;height:250px} .mm-gallery{padding:20px 15px} .mm-word{font-size:2.5rem} .mm-box{padding:30px 20px} .mm-poembox{padding:30px 20px} .mm-love{padding:50px 20px} }
+@media (prefers-reduced-motion: reduce) { .mm-heart,.mm-box::before,.mm-line,.mm-word,.mm-note { animation:none; } }
+
+html,body{min-height:100%}.mm-root{min-height:100vh}
+.mm-hidden{display:none}
+
+.mm-box,.mm-line,.mm-section{opacity:1}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+.mm-credit{font-family:'MmVibes',cursive;direction:ltr;text-align:center;color:#fff;font-size:30px;line-height:1.2;text-shadow:0 1px 3px rgba(194,24,91,.9),0 0 10px rgba(194,24,91,.6)}.mm-login .mm-box{margin-top:56px}.mm-credit.top{position:absolute;top:6px;left:0;right:0;z-index:50;pointer-events:none}.mm-credit.bot{padding:10px 0 40px}.mm-vidwrap.mm-own{padding-top:66.67%}.mm-vidwrap video{position:absolute;top:0;left:0;width:100%;height:100%;background:#000;object-fit:contain}.mm-songbox{display:flex;flex-direction:column;align-items:center;gap:14px;padding:22px 12px;border-radius:15px;background:linear-gradient(135deg,#ffe3ee,#ffc2d9)}.mm-songicon{font-size:46px;line-height:1}#mmSong{width:100%;max-width:520px;border-radius:30px;accent-color:#ff1493}.mm-ph{flex:0 0 auto;height:420px;width:auto;max-width:78vw;object-fit:cover;border-radius:20px;border:4px solid #FFB6C1;box-shadow:0 8px 20px rgba(255,20,147,.25);background:#FFE4EC}.mm-scroll{justify-content:safe center}</style></head>
+<body><div class="mm-root" dir="rtl" lang="ar"><div class="mm-credit top">Made by Yossef</div>
+<div class="mm-hearts" id="hearts" aria-hidden="true"></div>
+<div class="mm-login" id="login"><div class="mm-box">
+<h1 class="mm-title">Hi Nour</h1><p class="mm-sub">دخلي تاريخ ميلادك يا روحي</p><p class="mm-sub" style="font-size:.95rem;color:#FF1493;opacity:.85;margin-top:-16px">نسخة تجريبية — التاريخ 14 / 2</p>
+<div class="mm-group"><label for="day">اليوم</label><input id="day" type="number" min="1" max="31"></div>
+<div class="mm-group"><label for="month">الشهر</label><input id="month" type="number" min="1" max="12"></div>
+<button type="button" class="mm-btn" id="go"><span>اضغط هنا يا قمر 💕</span></button>
+<div class="mm-error" id="err"></div></div></div>
+<main class="mm-main mm-hidden" id="main">
+<section class="mm-section mm-poetry"><h2 class="mm-st">Words From The Heart</h2><div class="mm-panel mm-poembox">
+<p class="mm-line" style="animation-delay:0.1s">يا نور يا نور العين والقلب</p>
+<p class="mm-line" style="animation-delay:0.2s">حبك في قلبي زي النجم في السما</p>
+<p class="mm-line" style="animation-delay:0.3s">كل يوم معاكي هو عيد وفرحة</p>
+<p class="mm-line" style="animation-delay:0.4s">وكل لحظة بعيد عنك بتوجعني</p>
+<p class="mm-line" style="animation-delay:0.5s">أنتي القمر اللي بينور ليلي</p>
+<p class="mm-line" style="animation-delay:0.6s">والشمس اللي بتدفيني في الشتا</p>
+<p class="mm-line" style="animation-delay:0.7s">حبيبتي يا أجمل حاجة في الدنيا</p>
+<p class="mm-line" style="animation-delay:0.8s">يا نور... أنا بحبك أوي</p>
+</div></section>
+<section class="mm-section mm-memories"><h2 class="mm-st">Our Beautiful Memories</h2><div class="mm-panel mm-gallery"><div class="mm-scroll">
+<img class="mm-ph" src="./photo1.jpg" alt="صورة" loading="lazy"><img class="mm-ph" src="./photo2.jpg" alt="صورة" loading="lazy"><img class="mm-ph" src="./photo3.jpg" alt="صورة" loading="lazy">
+</div></div></section>
+<section class="mm-section mm-video"><h2 class="mm-st">Special Video</h2><div class="mm-panel mm-vid"><div class="mm-soon">فيديو ذكرياتكم يتحط هنا 🎬</div></div></section>
+<section class="mm-section mm-music"><h2 class="mm-st">Our Favorite Song</h2><div class="mm-panel mm-player"><div class="mm-songbox"><div class="mm-songicon">🎵</div><audio id="mmSong" src="./demo-song.mp3" controls preload="metadata"></audio></div><p class="mm-note">كل ما بسمع الأغنية دي بحبك أكتر وأكتر</p></div></section>
+<section class="mm-section mm-final"><div class="mm-panel mm-love"><h1 class="mm-word">بحبك</h1><p class="mm-from">من أحمد إلى نور ❤</p></div></section>
+<div class="mm-credit bot">Made by Yossef</div></main><button type="button" id="mmMute" aria-label="mute">🔊</button></div><script>var BDAY={day:14,month:2};
+var ERR=["لا يا قمر 🌙 مش دي المعلومات الصح!","يا حبيبتي 💕 التاريخ ده مش بتاعك!","غلط يا جميل 🌹 حاولي تاني!","لا يا عسل 🍯 ده مش تاريخ ميلادك!","يا روحي 💖 ركزي شوية!","يا قلبي ❤️ التاريخ ده غلط!"];
+var HEART='url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cpath%20d%3D%27M50%2088%20C10%2058%206%2030%2024%2018%20C38%209%2048%2018%2050%2028%20C52%2018%2062%209%2076%2018%20C94%2030%2090%2058%2050%2088%20Z%27%20fill%3D%27%23ffc0cb%27%20stroke%3D%27%23ff6b81%27%20stroke-width%3D%274%27%20stroke-linejoin%3D%27round%27/%3E%3C/svg%3E")';
+var hc=document.getElementById('hearts');
+for(var i=0;i<16;i++){var h=document.createElement('div');h.className='mm-heart';var s=80+((i*29)%80);h.style.left=((i*37+11)%100)+'%';h.style.animationDelay=((i*1.7)%15)+'s';h.style.width=h.style.height=s+'px';h.style.backgroundImage=HEART;hc.appendChild(h);}
+var actx=null,played=false;
+function initAudio(){try{var AC=window.AudioContext||window.webkitAudioContext;if(AC&&!actx){actx=new AC();}if(actx&&actx.state==='suspended'){actx.resume();}}catch(e){}}
+function chime(){if(!actx||played)return;played=true;try{var t0=actx.currentTime+0.05,notes=[523.25,659.25,783.99,1046.5];for(var k=0;k<notes.length;k++){var o=actx.createOscillator(),g=actx.createGain();o.type='sine';o.frequency.value=notes[k];var st=t0+k*0.28;g.gain.setValueAtTime(0.0001,st);g.gain.exponentialRampToValueAtTime(0.12,st+0.04);g.gain.exponentialRampToValueAtTime(0.0001,st+1.4);o.connect(g);g.connect(actx.destination);o.start(st);o.stop(st+1.5);}
+for(var b=0;b<2;b++){var o2=actx.createOscillator(),g2=actx.createGain();o2.type='sine';o2.frequency.value=60;var bs=t0+1.5+b*0.35;g2.gain.setValueAtTime(0.0001,bs);g2.gain.exponentialRampToValueAtTime(0.25,bs+0.03);g2.gain.exponentialRampToValueAtTime(0.0001,bs+0.25);o2.connect(g2);g2.connect(actx.destination);o2.start(bs);o2.stop(bs+0.3);}}catch(e){}}
+function watchPoem(){var el=document.querySelector('.mm-poetry');if(!el)return;if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){for(var i=0;i<es.length;i++){if(es[i].isIntersecting){chime();io.disconnect();}}},{threshold:0.3});io.observe(el);}else{chime();}}
+var master=null,muted=false,loopOn=false,loopTimer=null;
+var CH=[[220,261.63,329.63],[174.61,220,261.63],[261.63,329.63,392],[196,246.94,293.66]];
+function note(f,st,dur,vol){try{var o=actx.createOscillator(),g=actx.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(0.0001,st);g.gain.exponentialRampToValueAtTime(vol,st+0.08);g.gain.exponentialRampToValueAtTime(0.0001,st+dur);o.connect(g);g.connect(master);o.start(st);o.stop(st+dur+0.1);}catch(e){}}
+function bar(n){if(!actx||!master)return;var t=actx.currentTime+0.1,c=CH[n%4],q=0.6;for(var i=0;i<8;i++){note(c[i%3]*(i>2&&i<6?2:1),t+i*q*0.5,1.6,0.05);}note(c[0]/2,t,2.4,0.06);}
+function startLoop(){if(loopOn||!actx)return;loopOn=true;try{master=actx.createGain();master.gain.value=muted?0:0.7;master.connect(actx.destination);}catch(e){return;}var n=0;bar(n++);loopTimer=setInterval(function(){bar(n++);},4800);var b=document.getElementById('mmMute');if(b){b.style.display='block';b.addEventListener('click',function(){muted=!muted;if(master)master.gain.value=muted?0:0.7;b.innerHTML=muted?'\uD83D\uDD07':'\uD83D\uDD0A';});}}
+var err=document.getElementById('err'),timer;
+function showErr(m){err.textContent=m;err.className='mm-error show';clearTimeout(timer);timer=setTimeout(function(){err.className='mm-error';err.textContent='';},3000);}
+function check(){var d=parseInt(document.getElementById('day').value,10),m=parseInt(document.getElementById('month').value,10);
+if(!d||!m){showErr('يا حبيبتي 💕 أدخلي اليوم والشهر الأول!');return;}
+if(d===BDAY.day&&m===BDAY.month){initAudio();var l=document.getElementById('login');l.style.opacity='0';l.style.transform='scale(.8)';setTimeout(function(){l.style.display='none';var mn=document.getElementById('main');mn.className='mm-main';window.scrollTo(0,0);watchPoem();startLoop();},500);}
+else showErr(ERR[Math.floor(Math.random()*ERR.length)]);}
+document.getElementById('go').addEventListener('click',check);
+['day','month'].forEach(function(id){document.getElementById(id).addEventListener('keypress',function(e){if(e.key==='Enter')check();});});
+var sg=document.getElementById('mmSong');if(sg){sg.addEventListener('play',function(){if(master)master.gain.value=0;});function rs(){if(master&&!muted)master.gain.value=0.7;}sg.addEventListener('pause',rs);sg.addEventListener('ended',rs);}</script></body></html>
